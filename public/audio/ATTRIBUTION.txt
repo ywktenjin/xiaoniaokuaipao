@@ -1,0 +1,12 @@
+Classic Theme BGM: Flowerbed Fields
+Source: https://opengameart.org/content/flowerbed-fields
+Direct file: https://opengameart.org/sites/default/files/flowerbed_fields.ogg
+License: CC0
+
+Sunset Theme BGM: Desert Travel (Loop)
+Source: https://opengameart.org/content/desert-travel-loop
+Direct file: https://opengameart.org/sites/default/files/desert-travel_0.ogg
+License: CC0
+
+Mecha / Sakura / Lava Theme BGM:
+Generated in-app as procedural theme loops for stable playback and theme switching.
